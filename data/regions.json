@@ -9,7 +9,7 @@
    -117.65
   ],
   "file": "data/la.json",
-  "generated": "2026-12-08T00:34:00Z",
+  "generated": "2026-12-18T16:48:32Z",
   "counts": {
    "alpr": 4502,
    "speed": 75,
@@ -26,10 +26,10 @@
    -71.8
   ],
   "file": "data/ny.json",
-  "generated": "2026-12-08T00:35:34Z",
+  "generated": "2026-12-18T16:53:42Z",
   "counts": {
    "alpr": 3738,
-   "speed": 84,
+   "speed": 81,
    "city": 0
   }
  }
